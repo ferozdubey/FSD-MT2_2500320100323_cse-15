@@ -10,10 +10,10 @@ To understand how GraphQL schemas, queries, and resolvers are created and used w
 
 ## Technologies Used
 
-* Node.js
-* Express.js
-* GraphQL
-* express-graphql
+- Node.js
+- Express.js
+- GraphQL
+- express-graphql
 
 ## Main File
 
@@ -25,8 +25,8 @@ The program creates a GraphQL API with a `User` type and a `Query` type.
 
 The API provides:
 
-* A `hello` query
-* A `users` query that returns user details
+- A `hello` query
+- A `users` query that returns user details
 
 GraphiQL is enabled to test the API through a browser.
 
@@ -71,3 +71,5 @@ The GraphiQL interface displays the requested GraphQL query results.
 ## Learning Outcome
 
 This experiment demonstrates the basic implementation of a GraphQL API using Node.js and Express.
+
+# Thank You
